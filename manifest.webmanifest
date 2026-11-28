@@ -2,8 +2,45 @@
  "name": "Wild Words Trail",
  "short_name": "Wild Words",
  "description": "An educational word connect game",
+ "id": "./",
  "start_url": "./",
  "scope": "./",
+ "lang": "en",
+ "dir": "ltr",
+ "categories": [
+  "games",
+  "education"
+ ],
+ "screenshots": [
+  {
+   "src": "screenshot-1.png",
+   "sizes": "780x1520",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Forest trail"
+  },
+  {
+   "src": "screenshot-2.png",
+   "sizes": "780x1520",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "River trail"
+  },
+  {
+   "src": "screenshot-3.png",
+   "sizes": "780x1520",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Savanna trail"
+  },
+  {
+   "src": "screenshot-wide.png",
+   "sizes": "1280x720",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "Play on a computer"
+  }
+ ],
  "display": "standalone",
  "orientation": "portrait",
  "background_color": "#0e221e",
